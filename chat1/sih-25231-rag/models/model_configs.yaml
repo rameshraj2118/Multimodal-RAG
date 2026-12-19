@@ -1,0 +1,6 @@
+# Pointers to local model files (do NOT commit large model files).
+embedding_model: "models/embeddings/all-MiniLM-L6-v2"
+llm:
+  name: "local-llm"
+  path: "models/llm/ggml-model-q4_0.bin"
+  engine: "llama.cpp"  # or vLLM, or text-generation-server

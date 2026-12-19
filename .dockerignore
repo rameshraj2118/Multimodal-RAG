@@ -1,0 +1,18 @@
+node_modules
+build
+dist
+.git
+.vite
+coverage
+__pycache__
+*.py[cod]
+**/__pycache__
+**/chroma_db
+**/uploads
+**/data
+pptcontent
+RAG V2
+*.pptx
+*.zip
+.env
+**/.env
